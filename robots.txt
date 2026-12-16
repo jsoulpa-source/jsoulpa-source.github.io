@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jsoulpa-source.github.io/soul/sitemap.xml
